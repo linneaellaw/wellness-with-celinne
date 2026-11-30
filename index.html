@@ -41,7 +41,7 @@ a{color:inherit}
 .nav a.res:hover{background:var(--cocoa)}
 
 /* hero */
-.hero{position:relative;min-height:calc(100vh - 110px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 110px;overflow:hidden}
+.hero{position:relative;min-height:calc(100vh - 110px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 24px 110px;overflow:hidden}
 .hero .pre{display:flex;align-items:center;gap:18px;color:var(--soft)}
 .hero .pre i{width:46px;height:1px;background:var(--moss);opacity:.4}
 .lockup{position:relative;margin:26px 0 8px;line-height:.82;font-weight:400}
@@ -326,10 +326,10 @@ footer .foot-slogan{font-family:'Cormorant Garamond',serif;font-style:italic;fon
 @media (max-width:860px){.invites{grid-template-columns:1fr;max-width:400px;margin:0 auto;gap:50px}.inv:nth-child(2){margin-top:0}}
 .curtain{position:relative;height:0;z-index:6;pointer-events:none}.curtain canvas{position:absolute;left:0;top:0;width:100%;height:140px;display:block}
 .cols .signoff{break-inside:avoid;margin-top:.6em}.cols .signoff .sc{display:block;font-family:'Pinyon Script',cursive;font-size:2.4em;line-height:1.1;color:var(--cocoa)}
-@media (min-width:700px){.lockup .big{filter:url(#thin-s)}.lockup .sig .tx{filter:url(#thin-xs)}}@media (min-width:1100px){.lockup .big{filter:url(#thin)}.lockup .sig .tx{filter:url(#thin-sc)}}
 @media (min-width:861px){.cols p{break-inside:avoid}.cols p:nth-child(3){break-before:column}}
 .groups .g{background:var(--choc);color:var(--ivory);border-color:var(--choc);--soft:#43664A;--cocoa:#437350;--line:rgba(35,79,46,.18)}
 .groups .g .link{color:var(--ivory)}
+.awning{position:relative;z-index:5;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='46' viewBox='0 0 56 46'%3E%3Cpath d='M0 0h28v32a14 14 0 0 1-28 0z' fill='%23FBF8F2'/%3E%3Cpath d='M28 0h28v32a14 14 0 0 1-28 0z' fill='%23E4D7C3'/%3E%3C/svg%3E") left top/56px 46px repeat-x;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18));transform-origin:top;animation:unroll 1.4s cubic-bezier(.2,.7,.2,1) both}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(36px);transition:opacity 1.3s cubic-bezier(.2,.7,.2,1),transform 1.3s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
@@ -449,9 +449,9 @@ html,body{overflow-x:hidden;overflow-x:clip}
 <a class="res" href="#book">Book</a>
 </nav>
 </header>
+<div class="awning" aria-hidden="true"></div>
 
 <main>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="thin" x="-10%" y="-20%" width="120%" height="140%"><feMorphology operator="erode" radius="1.3"/></filter><filter id="thin-sc" x="-20%" y="-40%" width="140%" height="180%"><feMorphology operator="erode" radius=".6"/></filter><filter id="thin-xs" x="-20%" y="-40%" width="140%" height="180%"><feMorphology operator="erode" radius=".35"/></filter><filter id="thin-s" x="-10%" y="-20%" width="120%" height="140%"><feMorphology operator="erode" radius=".7"/></filter></svg>
 <section id="top" class="hero">
 <div class="stamp" aria-hidden="true">
 <svg viewBox="0 0 150 150"><defs><path id="st" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#st">DANCE · MASSAGE · CÔTE D'AZUR · </textPath></text></svg>
@@ -459,8 +459,7 @@ html,body{overflow-x:hidden;overflow-x:clip}
 </div>
 <p class="pre label"><i></i>Côte d'Azur<i></i></p>
 <h1 class="lockup"><span class="big"><span>Wellness</span></span><span class="sig"><span class="ko" aria-hidden="true">with Celinne</span><span class="tx">with Celinne</span></span></h1>
-<p class="tag slogan">Movement that makes you happy</p>
-<p class="tag sub">Dance and massage, brought to you with a Scandinavian flair.</p>
+<p class="tag">Bringing dance and massage to you, with a Scandinavian flair.</p>
 <div class="row"><a class="link" href="#dance">Dance</a><b></b><a class="link" href="#massage">Massage</a></div>
 <span class="scrollcue" aria-hidden="true"></span>
 </section>
