@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wellness with Celinne — Dance &amp; Massage, Côte d'Azur</title>
-<meta name="description" content="Ballroom dance lessons and lymphatic drainage by Celinne Karlsson on the Côte d'Azur. Movement that makes you happy: dance and massage with a Scandinavian flair.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23234F2E'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23F5EFE6'%3EC%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Ballroom dance lessons and lymphatic drainage by Celinne Karlsson on the Côte d'Azur. Bringing dance and massage to you, with a Scandinavian flair.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2321452B'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23F5EFE6'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Cormorant+Garamond:ital,wght@1,300&amp;family=Pinyon+Script&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Pinyon+Script&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
 <style>
-:root{--ivory:#234F2E;--paper:#2B5935;--sand:#336340;--choc:#EFE6D8;--choc-deep:#E3D8C6;--moss:#EFE6D8;--cocoa:#DCCBAE;--line:rgba(239,230,216,.24);--soft:#CFC7B4}
+:root{--ivory:#21452B;--paper:#285035;--sand:#2F5A3C;--choc:#EFE6D8;--choc-deep:#E3D8C6;--moss:#EFE6D8;--cocoa:#DCCBAE;--line:rgba(239,230,216,.24);--soft:#CFC7B4}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ivory);color:var(--moss);font-family:'Jost',system-ui,sans-serif;font-weight:300;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -28,7 +28,7 @@ a{color:inherit}
 .link:hover{background-size:0 1px;background-position:right bottom}
 
 /* header */
-.top{position:sticky;top:0;z-index:60;background:rgba(35,79,46,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .5s}
+.top{position:sticky;top:0;z-index:60;background:rgba(33,69,43,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .5s}
 .top.scrolled{box-shadow:0 8px 30px rgba(42,19,11,.06)}
 .brand{display:flex;justify-content:center;padding:18px 20px 14px;text-decoration:none;transition:padding .5s}
 .top.scrolled .brand{padding:10px 20px 8px}
@@ -47,19 +47,19 @@ a{color:inherit}
 .lockup{position:relative;margin:26px 0 8px;line-height:.82;font-weight:400}
 .lockup .big{display:block;font-family:'Instrument Serif',serif;font-size:clamp(84px,17vw,250px);letter-spacing:-.01em;text-transform:uppercase}
 .lockup .big span{display:inline-block;animation:up 1.5s cubic-bezier(.16,.8,.2,1) both}
-.lockup .sig{position:relative;z-index:2;display:block;margin-top:-.26em;font-family:'Pinyon Script',cursive;font-size:clamp(54px,9vw,132px);color:var(--cocoa);clip-path:inset(-60% 112% -40% -12%);animation:write 2.2s 1.1s cubic-bezier(.6,.05,.3,1) forwards}
+.lockup .sig{position:relative;z-index:2;display:block;margin-top:-.26em;font-family:'Pinyon Script',cursive;font-size:clamp(54px,9vw,132px);color:var(--cocoa);clip-path:inset(-60% 100% -40% 0);animation:write 2.2s 1.1s cubic-bezier(.6,.05,.3,1) forwards}
 .hero .tag{margin:34px 0 0;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(20px,2vw,26px);color:var(--soft);animation:rise 1.4s 1.9s cubic-bezier(.2,.7,.2,1) both}
-.hero .row{display:grid;grid-template-columns:1fr auto 1fr;width:min(420px,90vw);align-items:center;gap:22px;margin-top:30px;animation:rise 1.4s 2.2s cubic-bezier(.2,.7,.2,1) both}
-.hero .row .link:first-child{justify-self:end;margin-right:-.3em}.hero .row .link:last-child{justify-self:start}.hero .row b{width:5px;height:5px;border-radius:50%;background:var(--moss);opacity:.6}
+.hero .row{display:flex;align-items:center;gap:22px;margin-top:30px;animation:rise 1.4s 2.2s cubic-bezier(.2,.7,.2,1) both}
+.hero .row b{width:5px;height:5px;border-radius:50%;background:var(--moss);opacity:.6}
 .stamp{position:absolute;right:max(4vw,24px);top:13%;width:150px;height:150px;animation:fade 2s 2.4s both}
 .stamp svg{width:100%;height:100%;animation:spin 40s linear infinite}
 .stamp text{font-family:'Jost',sans-serif;font-size:10.5px;letter-spacing:.32em;fill:var(--moss)}
 .stamp .core{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Pinyon Script',cursive;font-size:38px;color:var(--cocoa)}
-.scrollcue{position:absolute;left:50%;margin-left:-.5px;bottom:26px;width:1px;height:60px;background:var(--line);overflow:hidden}
+.scrollcue{position:absolute;left:50%;bottom:26px;width:1px;height:60px;background:var(--line);overflow:hidden}
 .scrollcue::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--moss);animation:drop 2.4s cubic-bezier(.6,0,.4,1) infinite}
 @keyframes up{from{transform:translateY(105%);opacity:0}to{transform:none;opacity:1}}
 .lockup .sig{display:grid!important;justify-items:center}.lockup .sig>span{grid-area:1/1}.lockup .sig .ko{color:var(--ivory);-webkit-text-stroke:9px var(--ivory)}.lockup .sig .tx{position:relative}
-@keyframes write{to{clip-path:inset(-60% -12% -40% -12%)}}
+@keyframes write{to{clip-path:inset(-60% -5% -40% -3%)}}
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -71,7 +71,7 @@ a{color:inherit}
 .marquee span{font-family:'Instrument Serif',serif;font-size:26px;text-transform:uppercase;letter-spacing:.04em}
 .marquee em{font-family:'Pinyon Script',cursive;font-style:normal;font-size:30px;color:var(--cocoa)}
 @keyframes slide{to{transform:translateX(-100%)}}
-.marquee{background:#EFE6D8;color:#234F2E;border-color:#234F2E}.marquee em{color:#437350}
+.marquee{background:#EFE6D8;color:#21452B;border-color:#21452B}.marquee em{color:#3D6A4A}
 
 /* manifesto */
 .manifesto{padding:140px 0 110px;text-align:center}
@@ -86,7 +86,7 @@ a{color:inherit}
 .mood h3{margin:0 0 50px;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(38px,4.5vw,58px)}
 .mood h3 em{font-family:'Pinyon Script',cursive;font-style:normal;color:var(--cocoa);font-size:1.15em}
 .postcard{max-width:900px;margin:0 auto;background:var(--paper);padding:30px 30px 22px;box-shadow:0 30px 60px -30px rgba(42,19,11,.35),0 2px 0 rgba(42,19,11,.05);transform:rotate(-1.2deg);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.postcard{background:#FBF8F2;color:#234F2E}.postcard .cap .script{color:#437350}
+.postcard{background:#FBF8F2;color:#21452B}.postcard .cap .script{color:#3D6A4A}
 .postcard:hover{transform:rotate(0) scale(1.01)}
 .postcard .ph{overflow:hidden}
 .postcard img{width:100%;height:min(560px,60vw);object-fit:cover;object-position:center 35%;transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
@@ -96,7 +96,7 @@ a{color:inherit}
 .postcard .cap .script{font-size:34px;color:var(--cocoa)}
 
 /* white silhouette */
-.sil{--moss:#234F2E;--soft:#43664A;--cocoa:#437350;--line:rgba(35,79,46,.22);color:var(--moss);position:relative;background:#fff;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sil{--moss:#21452B;--soft:#3E5E47;--cocoa:#3D6A4A;--line:rgba(33,69,43,.22);color:var(--moss);position:relative;background:#fff;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sil .word{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:'Instrument Serif',serif;font-size:clamp(180px,30vw,470px);text-transform:uppercase;line-height:1;color:rgba(42,19,11,.05);white-space:nowrap;pointer-events:none}
 .sil .sil-in{position:relative;max-width:1240px;margin:0 auto;padding:80px 28px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
 .sil .fig{display:flex;justify-content:center}
@@ -139,7 +139,7 @@ a{color:inherit}
 .spot.dark .btn:hover{background:var(--ivory);color:var(--moss)}
 
 /* quote + club */
-.quote{padding:150px 24px 150px;text-align:center;background:#fff;color:#234F2E;--soft:#43664A}
+.quote{padding:150px 24px 150px;text-align:center;background:#fff;color:#21452B;--soft:#3E5E47}
 .quote p{margin:0;font-family:'Pinyon Script',cursive;font-size:clamp(40px,5.4vw,78px);line-height:1.05}
 .quote span{display:block;margin-top:24px}
 .club{padding:110px 24px 150px;text-align:center}
@@ -191,7 +191,7 @@ a{color:inherit}
 .book .q{margin:22px 0 0;font-family:'Pinyon Script',cursive;font-size:38px;opacity:.95}
 .book .q2{margin:8px 0 0;font-family:'Instrument Serif',serif;font-size:19px;opacity:.75}
 .book .btns{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:46px}
-.book .btn{border-color:rgba(35,79,46,.5)}
+.book .btn{border-color:rgba(33,69,43,.5)}
 .book .btn:hover{background:var(--ivory);color:var(--moss)}
 .book .contact{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 36px;margin-top:38px;font-size:14px;letter-spacing:.06em}
 .book .contact a{text-decoration:none;padding:10px 0;opacity:.85}
@@ -225,7 +225,7 @@ footer p{margin:16px 0 0;font-size:11px;letter-spacing:.28em;text-transform:uppe
 .awning{position:relative;z-index:5;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='46' viewBox='0 0 56 46'%3E%3Cpath d='M0 0h28v32a14 14 0 0 1-28 0z' fill='%23FBF8F2'/%3E%3Cpath d='M28 0h28v32a14 14 0 0 1-28 0z' fill='%23E4D7C3'/%3E%3C/svg%3E") left top/56px 46px repeat-x;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18));transform-origin:top;animation:unroll 1.4s cubic-bezier(.2,.7,.2,1) both}
 @keyframes unroll{from{transform:scaleY(0)}to{transform:none}}
 .stripes{height:22px;background:repeating-linear-gradient(90deg,#FBF8F2 0 22px,#E4D7C3 22px 44px)}
-.book{border-top:0}.book::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:repeating-linear-gradient(90deg,#234F2E 0 22px,#EFE6D8 22px 44px)}
+.book{border-top:0}.book::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:repeating-linear-gradient(90deg,#21452B 0 22px,#EFE6D8 22px 44px)}
 .giant .card .ph{border-radius:999px 999px 0 0;padding:10px;background:transparent;border:1px solid var(--line);position:relative}
 .giant .card .ph::after{content:"";position:absolute;inset:6px;border:1px solid var(--line);border-radius:999px 999px 0 0;pointer-events:none}
 .giant .card img{border-radius:999px 999px 0 0}
@@ -250,86 +250,6 @@ footer{position:relative}
 .cform .send{align-self:center;margin-top:8px;cursor:pointer;background:transparent;color:inherit;font-family:'Jost',sans-serif}
 .cform .status{margin:0;text-align:center;font-family:'Instrument Serif',serif;font-style:italic;font-size:20px;min-height:1.4em}
 @media (max-width:860px){.cform .row2{grid-template-columns:1fr}}
-.white{background:#fff;color:#234F2E;--soft:#43664A;--cocoa:#437350;--line:rgba(35,79,46,.18);--moss:#234F2E}
-.mood.white{padding:130px 0 140px}
-.stack{--cw:min(400px,58vw);position:relative;height:calc(var(--cw)*1.25 + 110px);max-width:1200px;margin:0 auto}
-.pc{position:absolute;left:50%;top:10px;width:var(--cw);margin:0;background:#FBF8F2;padding:14px 14px 10px;box-shadow:0 30px 60px -28px rgba(20,40,25,.45),0 1px 0 rgba(0,0,0,.05);
-transform:translateX(-50%) translate(var(--x,0px),var(--y,0px)) rotate(var(--r,0deg));transition:box-shadow .6s;will-change:transform}
-.pc img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
-
-.pc figcaption{display:flex;justify-content:center;align-items:center;gap:14px;padding-top:10px;min-height:44px;color:#234F2E}
-.pc figcaption .label{font-size:9px}.pc figcaption .script{font-size:30px;color:#437350}
-.pc.c{z-index:3}.pc.l{z-index:1}.pc.r{z-index:2}
-.pc:hover{z-index:5;box-shadow:0 40px 70px -24px rgba(20,40,25,.55)}
-.idx{padding:140px 0 150px;position:relative}
-.idx h2{margin:16px 0 0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(44px,5.4vw,80px);line-height:1;text-transform:uppercase}
-.idx h2 .script{text-transform:none;color:var(--cocoa)}
-.idx-list{list-style:none;margin:60px 0 0;padding:0;border-top:1px solid var(--line)}
-.idx-list a{position:relative;display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:20px;padding:18px 18px;border-bottom:1px solid var(--line);text-decoration:none;overflow:hidden;transition:color .5s}
-.idx-list a::before{content:"";position:absolute;inset:0;background:#EFE6D8;transform:scaleY(0);transform-origin:bottom;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.idx-list a:hover,.idx-list a:focus-visible{color:#234F2E}.idx-list a:hover::before,.idx-list a:focus-visible::before{transform:none}
-.idx-list a>*{position:relative}
-.idx-list .n{font-family:'Instrument Serif',serif;font-size:20px;letter-spacing:.1em;opacity:.7}
-.idx-list .w{font-family:'Instrument Serif',serif;font-size:clamp(52px,8.5vw,132px);line-height:.95;text-transform:uppercase;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.idx-list a:hover .w{transform:translateX(28px)}
-.idx-list .s{font-family:'Pinyon Script',cursive;font-size:clamp(24px,2.6vw,40px);color:var(--cocoa);padding:0 .2em .1em;transition:color .5s}
-.idx-list a:hover .s{color:#437350}
-.idx-list .th{display:none}
-.idx-float{position:fixed;left:0;top:0;width:280px;height:360px;object-fit:cover;border-radius:999px 999px 0 0;border:8px solid #FBF8F2;box-shadow:0 30px 60px rgba(0,0,0,.35);pointer-events:none;opacity:0;z-index:40;transform:translate(-50%,-50%) scale(.85) rotate(-4deg);transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.2,1)}
-.idx-float.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-2deg)}
-@media (pointer:coarse),(max-width:860px){.idx-float{display:none}.idx-list a{grid-template-columns:64px 1fr;gap:6px 16px}.idx-list .th{display:block;grid-row:1/3;width:64px;height:80px;object-fit:cover;border-radius:999px 999px 0 0}.idx-list .n{display:none}.idx-list .s{grid-column:2}}
-.happ.happ.wood .hc.c1{background:#F3EADC;color:#234F2E}.happ.wood .hc.c1 .script{color:#437350}
-.happ.wood .hc.c2{border-radius:999px 999px 0 0;padding-top:90px}
-.happ.wood .hc.c3{background:#234F2E;color:#F3EADC}
-.happ.wood .hc{box-shadow:0 30px 50px -20px rgba(0,0,0,.6)}
-.happ.wood .trio{position:relative;padding-bottom:16px}
-.happ.wood .trio::after{content:"";position:absolute;left:-24px;right:-24px;bottom:0;height:12px;background:linear-gradient(#7A5539,#4A2E1D);box-shadow:0 18px 26px -6px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,230,200,.35)}
-.happ.wood .btn:hover{background:#F3EADC;color:#3B2517}
-@media (max-width:860px){.pc{--cw:min(300px,60vw)}.happ.wood .trio::after{display:none}}
-.motion{padding:130px 0 120px;background:#fff;color:#234F2E;--soft:#43664A;--cocoa:#437350}
-.mo-head{text-align:center;margin-bottom:60px}
-.mo-head h2{margin:14px 0 0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(56px,8vw,120px);line-height:.9;text-transform:uppercase}
-.mo-head h2 .script{text-transform:none;color:var(--cocoa)}
-.mo-row{display:grid;grid-template-columns:repeat(2,minmax(0,380px));justify-content:center;gap:60px;align-items:start}
-.mv{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px}
-.mv:nth-child(even){margin-top:70px}
-.mvf{width:100%;aspect-ratio:9/15;border-radius:999px 999px 0 0;overflow:hidden;background:#e9e4da;padding:8px;border:1px solid rgba(35,79,46,.2)}
-.mvf video{width:100%;height:100%;object-fit:cover;display:block;border-radius:999px 999px 0 0;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
-.mv:hover video{transform:scale(1.04)}
-.mv figcaption{display:flex;flex-direction:column;align-items:center;gap:4px}
-.mv figcaption .label{font-size:10px;color:var(--soft)}
-.mv figcaption .script{font-size:32px;color:var(--cocoa);padding:0 .2em .1em}
-@media (max-width:860px){.mo-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:0 4px 10px;scrollbar-width:none}.mv{flex:0 0 68%;scroll-snap-align:center}.mv:nth-child(even){margin-top:0}}
-.hero .tag.slogan{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(32px,3.8vw,54px);letter-spacing:.01em;line-height:1.1;color:var(--choc);margin-top:30px;padding:0 .2em .1em}
-.hero .tag.sub{margin-top:10px;font-size:clamp(17px,1.6vw,21px)}
-footer .foot-slogan{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:30px;letter-spacing:0;text-transform:none;color:inherit;opacity:.95}
-.happ.white{background:#fff;border:0;padding:140px 0 150px}
-.happ.white .btn:hover{background:#234F2E;color:#fff}
-.invites{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;align-items:start;padding:10px 0 20px}
-.inv{background:#FBF8F2;color:#234F2E;box-shadow:0 30px 50px -28px rgba(20,40,25,.45),0 1px 0 rgba(0,0,0,.04);transform:rotate(var(--rot));transition:transform 1s cubic-bezier(.2,.7,.2,1),box-shadow 1s}
-.js .inv.rv{transform:translateY(36px) rotate(var(--rot))}.js .inv.rv.in{transform:rotate(var(--rot))}
-.inv:nth-child(2){margin-top:60px}
-.inv:hover,.js .inv.rv.in:hover{transform:rotate(0) translateY(-10px);box-shadow:0 40px 60px -26px rgba(20,40,25,.5)}
-.inv-in{margin:14px;border:1px solid rgba(35,79,46,.35);outline:1px solid rgba(35,79,46,.35);outline-offset:-6px;padding:30px 26px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
-.inv-k{margin:0;font-family:'Pinyon Script',cursive;font-size:26px;color:#437350}
-.inv-ph{width:78%;aspect-ratio:4/5;border-radius:999px 999px 0 0;overflow:hidden;margin:6px 0 10px}
-.inv-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 2s cubic-bezier(.2,.7,.2,1)}
-.inv:hover .inv-ph img{transform:scale(1.06)}
-.inv .label{font-size:10px;color:#43664A}
-.inv h3{margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(30px,2.8vw,40px);line-height:1;text-transform:uppercase}
-.inv h3 .script{display:block;text-transform:none;font-size:.95em;color:#437350;margin-bottom:4px;padding:0 .15em .05em}
-.inv-d{margin:4px 0 0;font-family:'Instrument Serif',serif;font-size:18px;line-height:1.55;color:#43664A;max-width:17rem}
-.inv-stub{position:relative;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 22px 16px;border-top:2px dashed rgba(35,79,46,.3);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:#43664A}
-.inv-stub::before,.inv-stub::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:#fff}
-.inv-stub::before{left:-10px}.inv-stub::after{right:-10px}
-.inv-stub .script{font-size:24px;letter-spacing:0;text-transform:none;color:#234F2E}
-@media (max-width:860px){.invites{grid-template-columns:1fr;max-width:400px;margin:0 auto;gap:50px}.inv:nth-child(2){margin-top:0}}
-.curtain{position:relative;height:0;z-index:6;pointer-events:none}.curtain canvas{position:absolute;left:0;top:0;width:100%;height:140px;display:block}
-.cols .signoff{break-inside:avoid;margin-top:.6em}.cols .signoff .sc{display:block;font-family:'Pinyon Script',cursive;font-size:2.4em;line-height:1.1;color:var(--cocoa)}
-@media (min-width:861px){.cols p{break-inside:avoid}.cols p:nth-child(3){break-before:column}}
-.groups .g{background:var(--choc);color:var(--ivory);border-color:var(--choc);--soft:#43664A;--cocoa:#437350;--line:rgba(35,79,46,.18)}
-.groups .g .link{color:var(--ivory)}
-.awning{position:relative;z-index:5;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='46' viewBox='0 0 56 46'%3E%3Cpath d='M0 0h28v32a14 14 0 0 1-28 0z' fill='%23FBF8F2'/%3E%3Cpath d='M28 0h28v32a14 14 0 0 1-28 0z' fill='%23E4D7C3'/%3E%3C/svg%3E") left top/56px 46px repeat-x;filter:drop-shadow(0 6px 8px rgba(0,0,0,.18));transform-origin:top;animation:unroll 1.4s cubic-bezier(.2,.7,.2,1) both}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(36px);transition:opacity 1.3s cubic-bezier(.2,.7,.2,1),transform 1.3s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
@@ -345,7 +265,7 @@ footer .foot-slogan{font-family:'Cormorant Garamond',serif;font-style:italic;fon
 .nav a:nth-child(n+4){border-top:1px solid var(--line)}
 .brand span,.brand em{font-size:24px}
 .stamp{width:104px;height:104px;top:4%;right:14px}.stamp .core{font-size:28px}
-.cols{columns:1}
+.cols{columns:1;text-align:left}
 .sil .sil-in,.spot,.groups .g{grid-template-columns:1fr}
 .sil .fig img{height:700px}
 .sil .txt{text-align:center;align-items:center;margin:0 auto}
@@ -394,28 +314,21 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 .finally(function(){btn.disabled=false;});});
 });
 </script>
-<script>
-addEventListener('DOMContentLoaded',function(){
-var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var st=document.querySelector('.stack'),pcs={l:st.querySelector('.l'),r:st.querySelector('.r'),c:st.querySelector('.c')},tk=false;
-function fan(){var rc=st.getBoundingClientRect(),p=reduce?1:Math.min(1,Math.max(0,(innerHeight-rc.top)/(innerHeight*.75)-.15)),sp=Math.min(380,innerWidth*.27);
-pcs.l.style.cssText='--x:'+(-sp*p)+'px;--y:'+(34*p)+'px;--r:'+(-9*p)+'deg';pcs.r.style.cssText='--x:'+(sp*p)+'px;--y:'+(34*p)+'px;--r:'+(8*p)+'deg';pcs.c.style.cssText='--r:'+(-2+2*p)+'deg';tk=false;}
-addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(fan);}},{passive:true});addEventListener('resize',fan);fan();
-var fl=document.querySelector('.idx-float');if(!fl||!matchMedia('(pointer:fine)').matches)return;var x=0,y=0,tx=0,ty=0,run=false;
-function loop(){x+=(tx-x)*.14;y+=(ty-y)*.14;fl.style.left=x+'px';fl.style.top=y+'px';if(fl.classList.contains('on')||Math.abs(tx-x)>1)requestAnimationFrame(loop);else run=false;}
-document.querySelectorAll('.idx-list a').forEach(function(a){a.addEventListener('mouseenter',function(e){fl.src=a.getAttribute('data-img');if(!x){x=e.clientX;y=e.clientY;}fl.classList.add('on');if(!run){run=true;requestAnimationFrame(loop);}});
-a.addEventListener('mouseleave',function(){fl.classList.remove('on');});a.addEventListener('mousemove',function(e){tx=e.clientX+160;ty=e.clientY;});});
-});
-</script>
-<script>
-addEventListener('DOMContentLoaded',function(){
-var vs=[].slice.call(document.querySelectorAll('.mv video'));if(!vs.length)return;
-var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function on(v){if(!v.src)v.src=v.getAttribute('data-src');if(!reduce){var p=v.play();if(p&&p.catch)p.catch(function(){});}}
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target);else if(e.target.src)e.target.pause();});},{rootMargin:'200px 0px'});vs.forEach(function(v){io.observe(v);});}
-else vs.forEach(on);
-});
-</script>
+<style id="pages">
+.rhero{padding:110px 24px 90px;text-align:center}
+.rhero h1{margin:26px 0 0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(84px,14vw,210px);line-height:.85;text-transform:uppercase}
+.rhero h1 .sig{display:block;font-family:'Pinyon Script',cursive;text-transform:none;font-size:.5em;color:var(--cocoa);margin-top:.05em;animation:rise 1.8s .9s cubic-bezier(.2,.7,.2,1) both}
+.rhero p{margin:34px auto 0;max-width:36rem;font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(20px,2vw,26px);line-height:1.5;color:var(--soft)}
+.cols .signoff{break-inside:avoid;margin-top:.6em}.cols .signoff .sc{display:block;font-family:'Pinyon Script',cursive;font-size:2.4em;line-height:1.1;color:var(--cocoa)}
+@media (min-width:861px){.cols p{break-inside:avoid}.cols p:nth-child(3){break-before:column}}
+.switch{padding:120px 28px 130px;text-align:center;border-top:1px solid var(--line)}
+.switch .sw{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(36px,9vw,140px);margin-top:40px}
+.switch .sw a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .5s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.switch .sw a:hover{opacity:.75;transform:translateY(-4px)}
+.switch .sw .n{font-size:11px;letter-spacing:.3em;color:var(--soft)}
+.switch .sw .w{font-family:'Instrument Serif',serif;font-size:clamp(48px,7vw,96px);line-height:.95;text-transform:uppercase}
+.switch .sw em{font-family:'Pinyon Script',cursive;font-style:normal;font-size:clamp(24px,2.6vw,34px);color:var(--cocoa);line-height:1.2;padding:0 .2em}
+</style>
 <style id="mobile-fix">
 html,body{overflow-x:hidden;overflow-x:clip}
 @media (max-width:860px){
@@ -434,19 +347,22 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .idx-list .w{font-size:clamp(34px,10vw,52px)}
 }
 </style>
+<script>
+addEventListener('DOMContentLoaded',function(){var t=new URLSearchParams(location.search).get('topic'),s=document.querySelector('.cform select');if(t&&s){[].forEach.call(s.options,function(o){if(o.text===t)s.value=o.text;});}});
+</script>
 </head>
 <body>
 
 <header class="top">
-<a class="brand" href="#top" aria-label="Wellness with Celinne, home"><span>WELLNESS</span><em>with</em><span>CELINNE</span></a>
+<a class="brand" href="index.html" aria-label="Wellness with Celinne, home"><span>WELLNESS</span><em>with</em><span>CELINNE</span></a>
 <nav class="nav" aria-label="Main">
-<a href="#celinne">Celinne</a>
-<a href="#dance">Dance</a>
-<a href="#massage">Massage</a>
-<a href="#happenings">Happenings</a>
+<a href="index.html" aria-current="page" style="background:rgba(239,230,216,.12)">Celinne</a>
+<a href="dance.html">Dance</a>
+<a href="massage.html">Massage</a>
+<a href="happenings.html">Happenings</a>
 <a href="retreats.html">Retreats</a>
-<a href="guide.html">Address Book</a>
-<a class="res" href="#book">Book</a>
+<a href="guide.html">City Guide</a>
+<a class="res" href="index.html#book">Reserve</a>
 </nav>
 </header>
 <div class="awning" aria-hidden="true"></div>
@@ -459,21 +375,21 @@ html,body{overflow-x:hidden;overflow-x:clip}
 </div>
 <p class="pre label"><i></i>Côte d'Azur<i></i></p>
 <h1 class="lockup"><span class="big"><span>Wellness</span></span><span class="sig"><span class="ko" aria-hidden="true">with Celinne</span><span class="tx">with Celinne</span></span></h1>
-<p class="tag">Bringing dance and massage to you, with a Scandinavian flair.</p>
-<div class="row"><a class="link" href="#dance">Dance</a><b></b><a class="link" href="#massage">Massage</a></div>
+<p class="tag">Bringing dance or massage to you, with a Scandinavian flair.</p>
+<div class="row"><a class="link" href="dance.html">Dance</a><b></b><a class="link" href="massage.html">Massage</a></div>
 <span class="scrollcue" aria-hidden="true"></span>
 </section>
 
 <div class="marquee" aria-hidden="true"><div>
-<span>Ballroom &amp; Latin</span><em>Dance</em><span>Lymphatic drainage</span><em>Restore</em><span>Bellinis at Belle Plage</span><em>Workshops</em><span>Brunches &amp; pop-ups</span><em>Riviera</em>
+<span>Ballroom &amp; Latin</span><em>Dance</em><span>Massage at Belle Plage</span><em>Restore</em><span>Bellinis à la plage</span><em>Workshops</em><span>Brunches &amp; pop-ups</span><em>Riviera</em>
 </div><div>
-<span>Ballroom &amp; Latin</span><em>Dance</em><span>Lymphatic drainage</span><em>Restore</em><span>Bellinis at Belle Plage</span><em>Workshops</em><span>Brunches &amp; pop-ups</span><em>Riviera</em>
+<span>Ballroom &amp; Latin</span><em>Dance</em><span>Massage at Belle Plage</span><em>Restore</em><span>Bellinis à la plage</span><em>Workshops</em><span>Brunches &amp; pop-ups</span><em>Riviera</em>
 </div></div>
 
 <section id="celinne" class="manifesto">
 <div class="wrap">
 <p class="label rv" style="color:var(--soft);margin:0 0 34px">About Celinne</p>
-<h2 class="rv">Private dance lessons and massage, wherever you are on the <span class="script">Riviera</span>.</h2>
+<h2 class="rv">Wellness with Celinne is an invitation to move from joy, to rest under a <span class="script">Scandinavian</span> touch, and to fall a little more in love with the Riviera.</h2>
 <div class="cols rv">
 <p>Let me introduce myself. My name is Celinne Karlsson. I'm originally from Sweden, and my love for movement began on the ballroom floor, competing across Europe. Life then took me to Oslo, London, Paris, Dubai and Bali, and eventually to the French Riviera, which I now call home.</p>
 <p>Along the way I discovered another passion: massage, and how important it is to feel at home in your own body. Health and beauty have always been close to my heart.</p>
@@ -484,147 +400,28 @@ html,body{overflow-x:hidden;overflow-x:clip}
 </div>
 </section>
 
-<section class="mood white">
+<section class="mood">
 <div class="wrap">
 <h3 class="rv">Meet <em>Celinne</em></h3>
-<div class="stack" aria-label="Postcards of Celinne">
-<figure class="pc l"><img src="images/celinne-laughing.webp" alt="Celinne laughing mid-step by an open window over Paris rooftops" loading="lazy"><figcaption><span class="script">Joy</span></figcaption></figure>
-<figure class="pc r"><img src="images/celinne-stairs.webp" alt="Celinne smiling on sunlit stone steps in training clothes" loading="lazy" style="object-position:center 30%"><figcaption><span class="script">Energy</span></figcaption></figure>
-<figure class="pc c"><img src="images/celinne-balcony-extension.webp" alt="Celinne in a long black dress, extending her leg in a dance pose on a Paris balcony" loading="lazy" style="object-position:center 30%"><figcaption><span class="label">Wellness with Celinne</span><span class="script">Celinne</span><span class="label">Côte d'Azur</span></figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="sil" aria-labelledby="sil-h" style="border-top:0">
-<div class="sil-in">
-<div class="fig rv"><img src="images/celinne-silhouette.webp" alt="Silhouette of Celinne in a ballroom pose, one arm raised high" width="759" height="1400" loading="lazy"></div>
-<div class="txt">
-<p class="label rv" style="color:var(--soft);margin:0">Ballroom &amp; Latin</p>
-<h2 id="sil-h" class="rv">Find your <span class="script sc">rhythm</span></h2>
-<p class="body rv">Celinne competed in ballroom across Europe. Today she shares it with warmth and humour: private lessons, couples and small groups, from first steps to polished technique.</p>
-<p class="label rv" style="color:var(--soft);margin:0">Beginners warmly welcome</p>
-<div class="rv"><a class="link" href="#book" data-topic="Dance lesson">Come and dance</a></div>
-</div>
+<figure class="postcard rv" style="margin:0 auto">
+<div class="ph"><img src="images/celinne-paris.webp" alt="Celinne striking a playful dance pose by a street sign in a Paris park" loading="lazy"></div>
+<figcaption class="cap"><span class="label" style="font-size:10px">Wellness with Celinne</span><span class="script">Celinne</span><span class="label" style="font-size:10px">Dance · Massage</span></figcaption>
+</figure>
 </div>
 </section>
 
-<section class="motion" aria-labelledby="mo-h">
-<div class="wrap">
-<div class="mo-head"><p class="label rv" style="margin:0;color:var(--soft)">Moments, filmed</p><h2 id="mo-h" class="rv">In <span class="script sc">motion</span></h2></div>
-<div class="mo-row">
-<figure class="mv rv"><div class="mvf"><video muted loop playsinline preload="none" poster="videos/ballroom-1.jpg" data-src="videos/ballroom-1.mp4" aria-label="In the spotlight"></video></div><figcaption><span class="label">Ballroom &amp; Latin</span><span class="script">In the spotlight</span></figcaption></figure>
-<figure class="mv rv"><div class="mvf"><video muted loop playsinline preload="none" poster="videos/ballroom-2.jpg?v=2" data-src="videos/ballroom-2.mp4?v=2" aria-label="On the floor"></video></div><figcaption><span class="label">Showcase</span><span class="script">On the floor</span></figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="idx" aria-labelledby="idx-h">
-<div class="wrap">
-<p class="label rv" style="margin:0;color:var(--soft)">The offerings</p>
-<h2 id="idx-h" class="rv">Choose your <span class="script sc">moment</span></h2>
-<ul class="idx-list">
-<li><a href="#dance" data-img="images/dance-couple-bw.webp"><span class="n">I</span><span class="w">Dance</span><span class="s">From joy</span><img class="th" src="images/dance-couple-bw.webp" alt="" loading="lazy"></a></li>
-<li><a href="#massage" data-img="images/massage-skin.webp"><span class="n">II</span><span class="w">Massage</span><span class="s">A touch that listens</span><img class="th" src="images/massage-skin.webp" alt="" loading="lazy"></a></li>
-<li><a href="#happenings" data-img="images/group-coast.webp"><span class="n">III</span><span class="w">Happenings</span><span class="s">On the Riviera</span><img class="th" src="images/group-coast.webp" alt="" loading="lazy"></a></li>
-<li><a href="retreats.html" data-img="images/massage-stones.webp"><span class="n">IV</span><span class="w">Retreats</span><span class="s">At your retreat</span><img class="th" src="images/massage-stones.webp" alt="" loading="lazy"></a></li>
-<li><a href="guide.html" data-img="images/celinne-balcony-arm.webp"><span class="n">V</span><span class="w">Address Book</span><span class="s">Celinne's favourites</span><img class="th" src="images/celinne-balcony-arm.webp" alt="" loading="lazy"></a></li>
-</ul>
-</div>
-<img class="idx-float" src="images/dance-couple-bw.webp" alt="" aria-hidden="true">
-</section>
-
-<section id="dance" class="spot dark">
-<div class="panel">
-<p class="label rv" style="margin:0;opacity:.75">I · Dance</p>
-<h2 class="rv"><span class="script sc">Dance</span>For the joy of it</h2>
-<p class="body rv">Dance with Celinne is about the feeling and the fun of it. No prestige, no pride, no strictness: just a relaxed, easy-going hour where you feel safe, laugh, and move together. Consider this your invitation, with open arms.</p>
-<p class="fine rv">Beginners welcome · All levels · Connection · Joy · Technique</p>
-<div class="menu rv">
-<div><span>Private lesson</span><span>Price on request</span></div>
-<div><span>Couples</span><span>Price on request</span></div>
-<div><span>Group class</span><span>Schedule on request</span></div>
-</div>
-<div class="rv"><a class="btn" href="#book" data-topic="Dance lesson">Come and dance</a></div>
-</div>
-<div class="media"><img src="images/dance-solo-bw.webp" alt="A Latin dancer in a long black dress, poised in a spotlight" loading="lazy" style="object-position:center 30%"><div class="vert"><em>Ballroom</em> &amp; Latin</div></div>
-</section>
-
-<section id="massage" class="spot light">
-<div class="media"><img src="images/celinne-massage-terrace.webp" alt="Celinne beside her massage table on a terrace above the sea" loading="lazy" style="object-position:center 40%"><div class="vert"><em>Lymphatic</em> drainage</div></div>
-<div class="panel">
-<p class="label rv" style="margin:0;color:var(--soft)">II · Massage</p>
-<h2 class="rv"><span class="script sc">Massage</span>A touch that listens</h2>
-<p class="body rv">No memorised routine. Celinne takes her time, searching out the tension and working where your body needs it, to ease tension and leave you relaxed and comfortable. A Scandinavian touch, at a spa, in your hotel suite, at your villa or on your yacht.</p>
-<p class="fine rv">Trained at Axelssons · Goldfinger deep tissue</p>
-<div class="menu rv">
-<div><span>Lymphatic drainage</span><span>60 or 90 min</span></div>
-<div><span>Deep tissue</span><span>60 or 90 min</span></div>
-<div><span>Relaxing massage</span><span>60 or 90 min</span></div>
-<div><span>Miracle Face</span><span>30 min</span></div>
-<div><span>Chair massage</span><span>15 min</span></div>
-</div>
-<p class="note rv"><span class="label">Lymphatic drainage, two methods</span>Celinne works in both: the Scandinavian <em>Vodder</em> method, gentle and rhythmic, and the Brazilian <em>Renata França</em> method, firmer and quicker. She'll help you choose the one that suits you.</p>
-<div class="rv"><a class="btn" href="#book" data-topic="Massage / treatment">Book a treatment</a></div>
-</div>
-</section>
-
-<section id="happenings" class="happ white">
-<div class="wrap">
-<div class="head">
-<p class="label rv" style="color:var(--soft);margin:0">Happenings</p>
-<h2 class="rv">The <em>Social Club</em></h2>
-<p class="rv">No fixed weekly schedule: each date is announced on Instagram.</p>
-</div>
-<div class="invites">
-<article class="inv rv" style="--rot:-1.6deg">
-<div class="inv-in">
-<p class="inv-k">You are invited</p>
-<div class="inv-ph"><img src="images/bellinis.webp" alt="Bellinis on a café table" loading="lazy" style="object-position:center 55%"></div>
-<p class="label">By the sea</p>
-<h3><span class="script">Dance &amp; Bellinis</span>at Belle Plage</h3>
-<p class="inv-d">A relaxed class by the sea, followed by a Bellini in the sun.</p>
-</div>
-<div class="inv-stub"><span>Admit one</span><span class="script">RSVP</span><span>Date on Instagram</span></div>
-</article>
-<article class="inv rv" style="--rot:1.2deg">
-<div class="inv-in">
-<p class="inv-k">You are invited</p>
-<div class="inv-ph"><img src="videos/group-class.jpg?v=2" alt="" loading="lazy" style="object-position:center 55%"></div>
-<p class="label">Mornings</p>
-<h3><span class="script">Workshops</span>&amp; Brunches</h3>
-<p class="inv-d">A morning of movement, then a long table and good company.</p>
-</div>
-<div class="inv-stub"><span>Admit one</span><span class="script">RSVP</span><span>Date on Instagram</span></div>
-</article>
-<article class="inv rv" style="--rot:-0.8deg">
-<div class="inv-in">
-<p class="inv-k">You are invited</p>
-<div class="inv-ph"><img src="images/group-coast.webp" alt="Women with tote bags by the sea" loading="lazy" style="object-position:center 62%"></div>
-<p class="label">Together</p>
-<h3><span class="script">Pop-ups</span>&amp; Collaborations</h3>
-<p class="inv-d">Shared moments with other creators, in places worth discovering.</p>
-</div>
-<div class="inv-stub"><span>Admit one</span><span class="script">RSVP</span><span>Date on Instagram</span></div>
-</article>
-</div>
-<div class="foot rv"><a class="btn" href="https://www.instagram.com/wellnesswithcelinne/">See dates on Instagram</a></div>
-</div>
-</section>
-
-<section id="retreats" class="groups">
-<div class="wrap">
-<h2 class="rv">Retreats &amp; events <span class="script sc">on the Riviera</span></h2>
-<div class="g three rv">
-<div><p class="label" style="margin:0;color:var(--soft)">For your retreat</p><h3>Retreats</h3><p>Dance sessions and treatments for your retreat, for a few guests or the whole group, wherever you gather on the Riviera.</p><div><a class="link" href="retreats.html">Discover retreats</a></div></div>
-<div><p class="label" style="margin:0;color:var(--soft)">For teams</p><h3>Corporate events</h3><p>A relaxed dance class to bring a team together, or treatments to let them recharge, tailored to your event.</p><div><a class="link" href="#book" data-topic="Corporate event">Enquire</a></div></div>
-<div><p class="label" style="margin:0;color:var(--soft)">For brands</p><h3>Pop-ups &amp; brand collaborations</h3><p>Dance or treatments for a launch, a pop-up or a brand moment, created together with you.</p><div><a class="link" href="#book" data-topic="Pop-up / brand collaboration">Enquire</a></div></div>
-</div>
+<section class="giant" aria-label="Offerings">
+<div class="gw" aria-hidden="true">Offerings</div>
+<div class="cards">
+<a class="card rv" href="dance.html"><div class="ph"><img src="images/dance-partner.webp" alt="Celinne and her partner in a Latin hold in a mirrored ballroom studio" loading="lazy"></div><div class="t">Dance<em>From joy</em></div></a>
+<a class="card rv" href="massage.html"><div class="ph"><img src="images/celinne-massage-table.webp" alt="Celinne beside her massage table at a private villa pool" loading="lazy"></div><div class="t">Massage<em>A touch that listens</em></div></a>
+<a class="card rv" href="happenings.html"><div class="ph"><img src="images/group-coast.webp" alt="A small group walking the coastal path above the Mediterranean" loading="lazy"></div><div class="t">Happenings<em>On the Riviera</em></div></a>
 </div>
 </section>
 
 <section id="book" class="book">
-<h2 class="rv">Make time <em>for yourself</em></h2>
-<p class="q rv">Dance lessons, treatments and events</p>
+<h2 class="rv">Indisputably, <em>it is time.</em></h2>
+<p class="q rv">Shall we dance, or shall we restore?</p>
 <p class="q2 rv">Tell Celinne what you would like, with your preferred date and place. She replies personally.</p>
 <div class="ways rv">
 <a class="btn wa" href="https://wa.me/33617332413?text=Hello%20Celinne%2C%20I%27m%20interested%20in%20a%20dance%20lesson%20or%20treatment." target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Message on WhatsApp</a>
@@ -658,8 +455,7 @@ html,body{overflow-x:hidden;overflow-x:clip}
 
 <div class="stripes" aria-hidden="true"></div>
 <footer>
-<a class="brand" href="#top" aria-label="Back to top"><span>WELLNESS</span><em>with</em><span>CELINNE</span></a>
-<p class="foot-slogan">Movement that makes you happy</p>
+<a class="brand" href="index.html" aria-label="Back to top"><span>WELLNESS</span><em>with</em><span>CELINNE</span></a>
 <p>Dance · Massage · Côte d'Azur</p>
 </footer>
 
