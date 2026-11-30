@@ -322,11 +322,11 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 .cols .signoff{break-inside:avoid;margin-top:.6em}.cols .signoff .sc{display:block;font-family:'Pinyon Script',cursive;font-size:2.4em;line-height:1.1;color:var(--cocoa)}
 @media (min-width:861px){.cols p{break-inside:avoid}.cols p:nth-child(3){break-before:column}}
 .switch{padding:120px 28px 130px;text-align:center;border-top:1px solid var(--line)}
-.switch .sw{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(36px,9vw,140px);margin-top:40px}
+.switch .sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;max-width:1180px;margin:44px auto 0;gap:24px}@media (max-width:760px){.switch .sw{grid-template-columns:1fr;gap:44px}}
 .switch .sw a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .5s,transform .8s cubic-bezier(.2,.7,.2,1)}
 .switch .sw a:hover{opacity:.75;transform:translateY(-4px)}
 .switch .sw .n{font-size:11px;letter-spacing:.3em;color:var(--soft)}
-.switch .sw .w{font-family:'Instrument Serif',serif;font-size:clamp(48px,7vw,96px);line-height:.95;text-transform:uppercase}
+.switch .sw .w{font-family:'Instrument Serif',serif;font-size:clamp(40px,4.6vw,68px);line-height:.95;text-transform:uppercase;white-space:nowrap}
 .switch .sw em{font-family:'Pinyon Script',cursive;font-style:normal;font-size:clamp(24px,2.6vw,34px);color:var(--cocoa);line-height:1.2;padding:0 .2em}
 .spot .media.sil-media{background:#fff;border-left:1px solid rgba(33,69,43,.12)}.spot .media.sil-media img{object-fit:contain;object-position:center bottom;inset:6% 0 0;height:94%}.spot .media.sil-media .vert{color:var(--ivory);text-shadow:none}
 </style>
