@@ -615,8 +615,8 @@ f.addEventListener('submit',function(e){e.preventDefault();if(f._honey&&f._honey
 f.querySelector('[name=_subject]').value='New enquiry: '+sel.value+' · Wellness with Celinne';
 btn.disabled=true;st.textContent='Sending…';
 fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
-.then(function(r){return r.json();}).then(function(d){if(String(d.success)==='true'){f.reset();st.textContent='Thank you. Célinne will reply personally, very soon.';}else{throw 0;}})
-.catch(function(){st.innerHTML='Sorry, that didn’t go through. Please try again, or <a href="https://wa.me/33617332413">message Célinne on WhatsApp</a>.';})
+.then(function(r){return r.json();}).then(function(d){if(String(d.success)==='true'){f.reset();st.textContent='Thank you. Celinne will reply personally, very soon.';}else{throw 0;}})
+.catch(function(){st.innerHTML='Sorry, that didn’t go through. Please try again, or <a href="https://wa.me/33617332413">message Celinne on WhatsApp</a>.';})
 .finally(function(){btn.disabled=false;});});
 });
 </script>
@@ -645,7 +645,7 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 
 <section class="sil green" aria-labelledby="sil-h" style="border-top:0">
 <div class="sil-in">
-<div class="pfig rv"><figure class="polaroid"><div class="pi"><img src="images/celinne-silhouette.webp" alt="Silhouette of Célinne in a ballroom pose, one arm raised high" width="759" height="1400" loading="lazy"></div><figcaption>Célinne</figcaption></figure></div>
+<div class="pfig rv"><figure class="polaroid"><div class="pi"><img src="images/celinne-silhouette.webp" alt="Silhouette of Celinne in a ballroom pose, one arm raised high" width="759" height="1400" loading="lazy"></div><figcaption>Celinne</figcaption></figure></div>
 <div class="txt">
 <p class="label rv" style="color:var(--soft);margin:0">Ballroom &amp; Latin</p>
 <h2 id="sil-h" class="rv">Every line begins <span class="script sc">with a breath</span></h2>

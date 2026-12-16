@@ -615,8 +615,8 @@ f.addEventListener('submit',function(e){e.preventDefault();if(f._honey&&f._honey
 f.querySelector('[name=_subject]').value='New enquiry: '+sel.value+' · Wellness with Celinne';
 btn.disabled=true;st.textContent='Sending…';
 fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
-.then(function(r){return r.json();}).then(function(d){if(String(d.success)==='true'){f.reset();st.textContent='Thank you. Célinne will reply personally, very soon.';}else{throw 0;}})
-.catch(function(){st.innerHTML='Sorry, that didn’t go through. Please try again, or <a href="https://wa.me/33617332413">message Célinne on WhatsApp</a>.';})
+.then(function(r){return r.json();}).then(function(d){if(String(d.success)==='true'){f.reset();st.textContent='Thank you. Celinne will reply personally, very soon.';}else{throw 0;}})
+.catch(function(){st.innerHTML='Sorry, that didn’t go through. Please try again, or <a href="https://wa.me/33617332413">message Celinne on WhatsApp</a>.';})
 .finally(function(){btn.disabled=false;});});
 });
 </script>
@@ -668,7 +668,7 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 <div class="steps rv">
 <div><span class="n">I</span><h3>Tell Celinne</h3><p>Share your dates, the place and how many guests you are expecting.</p></div>
 <div><span class="n">II</span><h3>Shape the mix</h3><p>Dance, treatments, or both: together you decide what suits your group and your programme.</p></div>
-<div><span class="n">III</span><h3>She comes to you</h3><p>Célinne brings dance and massage to wherever you gather on the Riviera.</p></div>
+<div><span class="n">III</span><h3>She comes to you</h3><p>Celinne brings dance and massage to wherever you gather on the Riviera.</p></div>
 </div>
 </div>
 </section>
