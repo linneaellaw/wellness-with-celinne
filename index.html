@@ -394,6 +394,11 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
+.marquee.thin{padding:9px 0}
+.marquee.thin div{gap:34px;padding-right:34px;animation:slide2 44s linear infinite}
+.marquee.thin span{font-size:19px}
+.marquee.thin em{font-size:23px}
+@keyframes slide2{from{transform:translateX(-100%)}to{transform:translateX(0)}}
 .amp{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:.8em;padding:0 .06em;letter-spacing:0}
 #celinne .cols{columns:1!important;max-width:660px;margin:64px auto 0;text-align:center;hyphens:none;-webkit-hyphens:none;font-size:21px;line-height:1.7}
 #celinne .cols p{margin:0 0 1.3em;break-before:auto!important}
@@ -649,6 +654,12 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 </div>
 </div>
 </section>
+
+<div class="marquee thin" aria-hidden="true"><div>
+<span>Private lessons</span><em>Glow</em><span>Lymphatic drainage</span><em>Unwind</em><span>Villas · hotels · yachts</span><em>Joy</em><span>Retreats &amp; events</span><em>Côte d'Azur</em>
+</div><div>
+<span>Private lessons</span><em>Glow</em><span>Lymphatic drainage</span><em>Unwind</em><span>Villas · hotels · yachts</span><em>Joy</em><span>Retreats &amp; events</span><em>Côte d'Azur</em>
+</div></div>
 
 <section id="celinne" class="manifesto">
 <div class="wrap">
