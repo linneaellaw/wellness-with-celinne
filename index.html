@@ -394,6 +394,15 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
+.stamp-m{display:none!important}
+@media (max-width:860px){
+.hero>.stamp{display:none!important}
+.hero .pre{position:relative}
+.hero .pre .stamp-m{display:block!important;position:absolute!important;width:74px!important;height:74px!important;top:-26px!important;right:-60px!important;left:auto!important}
+.stamp-m .core{display:flex}
+.lockup{margin-top:40px!important}
+.hero{padding-top:56px!important}
+}
 .inv-stub{font-size:8px!important;letter-spacing:.16em!important;padding:14px 16px 16px!important;gap:6px!important}
 .inv-stub>span{white-space:nowrap}
 .inv-stub .script{font-size:20px!important}
@@ -720,7 +729,7 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 <svg viewBox="0 0 150 150"><defs><path id="st" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#st">DANCE · MASSAGE · CÔTE D'AZUR · </textPath></text></svg>
 <div class="core">C</div>
 </div>
-<p class="pre label"><i></i>Côte d'Azur<i></i></p>
+<div class="pre label"><i></i>Côte d'Azur<i></i><span class="stamp stamp-m" aria-hidden="true"><svg viewBox="0 0 150 150"><defs><path id="st2" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#st2">DANCE · MASSAGE · CÔTE D'AZUR · </textPath></text></svg><span class="core">C</span></span></div>
 <h1 class="lockup"><span class="big"><span>Wellness</span></span><span class="sig"><span class="ko" aria-hidden="true">with Celinne</span><span class="tx">with Celinne</span></span></h1>
 <p class="tag slogan">Movement that makes you happy</p>
 <p class="tag sub">Bringing dance or massage to you, with a Scandinavian flair.</p>
