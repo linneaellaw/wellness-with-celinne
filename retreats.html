@@ -394,11 +394,10 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
-.marquee.thin{padding:9px 0}
-.marquee.thin div{gap:34px;padding-right:34px;animation:slide2 44s linear infinite}
-.marquee.thin span{font-size:19px}
-.marquee.thin em{font-size:23px}
-@keyframes slide2{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+.marquee{padding:0!important;height:46px;display:flex;align-items:center}
+.marquee div{display:inline-flex!important;align-items:center;flex:none;gap:34px!important;padding-right:34px!important;animation:slide 44s linear infinite!important}
+.marquee span{font-size:19px!important;line-height:1;display:block;padding-top:.14em}
+.marquee em{font-size:23px!important;line-height:1;display:block;padding-bottom:.06em}
 .amp{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:.8em;padding:0 .06em;letter-spacing:0}
 #celinne .cols{columns:1!important;max-width:660px;margin:64px auto 0;text-align:center;hyphens:none;-webkit-hyphens:none;font-size:21px;line-height:1.7}
 #celinne .cols p{margin:0 0 1.3em;break-before:auto!important}
