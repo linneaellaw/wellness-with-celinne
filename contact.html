@@ -394,6 +394,18 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
+.switch.sfoot{background:var(--paper);padding:64px 28px 30px;border-top:1px solid var(--line)}
+.sfoot .sw{margin-top:26px!important}
+.sfoot .sw .w,.sfoot .sw.four .w{font-size:clamp(28px,2.5vw,38px)!important}
+.sfoot .sw em{font-size:clamp(18px,1.5vw,22px)!important}
+@media (min-width:861px){.sfoot .sw{max-width:900px!important}.sfoot .sw.four{max-width:1100px!important}}
+.fbar{max-width:1240px;margin:54px auto 0;padding-top:24px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.fbar .brand{padding:0;justify-content:flex-start}
+.fbar .brand span,.fbar .brand em{font-size:19px}
+.fbar p{margin:0;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+.fbar .fl{display:flex;justify-content:flex-end;gap:12px}
+.fbar a{text-decoration:none}.fbar .fl a:hover{color:var(--moss)}
+@media (max-width:860px){.switch.sfoot{padding:56px 22px 28px}.sfoot .sw,.sfoot .sw.four{gap:22px!important}.fbar{grid-template-columns:1fr;justify-items:center;text-align:center;gap:12px;margin-top:44px}.fbar .brand{justify-content:center}.fbar .fl{justify-content:center}}
 .groups{border-top:1px solid var(--line);padding:130px 0 140px}
 .dpanel.mprice{border-top:0;padding:110px 0 120px}
 .dpanel .menu span:first-child i{font-family:'Jost',sans-serif;font-style:normal;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-left:12px;vertical-align:.25em}
@@ -679,6 +691,16 @@ fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',he
 <div class="mono rv" aria-hidden="true">Celinne</div>
 <div class="contact rv"><a href="tel:+33617332413">+33 6 17 33 24 13</a><a href="mailto:celinne.karlsson@icloud.com">celinne.karlsson@icloud.com</a><a href="https://www.instagram.com/wellnesswithcelinne/">@wellnesswithcelinne</a></div>
 </section>
+
+<footer class="switch sfoot">
+<p class="label k">Discover</p>
+<div class="sw four"><a href="dance.html"><span class="w">Dance</span><em>From joy</em></a><a href="massage.html"><span class="w">Massage</span><em>A touch that listens</em></a><a href="happenings.html"><span class="w">Happenings</span><em>On the Riviera</em></a><a href="retreats.html"><span class="w">Retreats</span><em>For your group</em></a></div>
+<div class="fbar">
+<a class="brand" href="index.html" aria-label="Wellness with Celinne, home"><span>WELLNESS</span><em>with</em><span>CELINNE</span></a>
+<p>Dance · Massage · Côte d'Azur</p>
+<p class="fl"><a href="contact.html">Contact</a><span aria-hidden="true">·</span><a href="https://www.instagram.com/wellnesswithcelinne/">Instagram</a></p>
+</div>
+</footer>
 </main>
 
 </body>
