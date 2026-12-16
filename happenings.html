@@ -382,6 +382,9 @@ html,body{overflow-x:hidden;overflow-x:clip}
 }
 
 /* ===== 16 Dec rebuild ===== */
+.nav{background:#EFE6D8;--line:rgba(33,69,43,.22)}
+.nav a,.nav a.res{background:transparent;color:#21452B;transition:background .35s,color .35s}
+.nav a:hover,.nav a:focus-visible,.nav a:active,.nav a[aria-current="page"],.nav a.res:hover,.nav a.res[aria-current="page"]{background:#21452B;color:#EFE6D8}
 .nav{grid-template-columns:repeat(6,1fr)}
 @media (max-width:860px){
 .nav{grid-template-columns:repeat(3,minmax(0,1fr))!important}
@@ -636,7 +639,7 @@ var h=location.hash.slice(1);if(h)open(h);
 <a href="index.html">Celinne</a>
 <a href="dance.html">Dance</a>
 <a href="massage.html">Massage</a>
-<a href="happenings.html" aria-current="page" style="background:rgba(239,230,216,.12)">Happenings</a>
+<a href="happenings.html" aria-current="page">Happenings</a>
 <a href="retreats.html">Retreats</a>
 <a href="contact.html" class="res">Contact</a>
 </nav>
