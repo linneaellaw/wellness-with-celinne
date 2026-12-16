@@ -394,6 +394,7 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
+.book .mono{margin:70px auto 22px!important}
 .marquee{padding:0!important;height:46px;display:flex;align-items:center}
 .marquee div{display:inline-flex!important;align-items:center;flex:none;gap:34px!important;padding-right:34px!important;animation:slide 44s linear infinite!important}
 .marquee span{font-size:19px!important;line-height:1;display:block;padding-top:.14em}
@@ -604,8 +605,8 @@ f.addEventListener('submit',function(e){e.preventDefault();if(f._honey&&f._honey
 f.querySelector('[name=_subject]').value='New enquiry: '+sel.value+' · Wellness with Celinne';
 btn.disabled=true;st.textContent='Sending…';
 fetch('https://formsubmit.co/ajax/celinne.karlsson@icloud.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
-.then(function(r){return r.json();}).then(function(d){if(String(d.success)==='true'){f.reset();st.textContent='Thank you. Celinne will reply personally, very soon.';}else{throw 0;}})
-.catch(function(){st.innerHTML='Sorry, that didn’t go through. Please try again, or <a href="https://wa.me/33617332413">message Celinne on WhatsApp</a>.';})
+.then(function(r){return r.json();}).then(function(d){if(String(d.success)==='true'){f.reset();st.textContent='Thank you. Célinne will reply personally, very soon.';}else{throw 0;}})
+.catch(function(){st.innerHTML='Sorry, that didn’t go through. Please try again, or <a href="https://wa.me/33617332413">message Célinne on WhatsApp</a>.';})
 .finally(function(){btn.disabled=false;});});
 });
 
@@ -699,7 +700,7 @@ var h=location.hash.slice(1);if(h)open(h);
 <div class="own rv"><div class="own-in">
 <p class="inv-k">Or…</p>
 <h3>Create your own</h3>
-<p>A class for your friends, a birthday, a brunch with movement or a team morning: tell Celinne your idea, and she’ll shape a happening around it.</p>
+<p>A class for your friends, a birthday, a brunch with movement or a team morning: tell Célinne your idea, and she’ll shape a happening around it.</p>
 <a class="btn" href="contact.html?topic=Happening#book">Plan yours</a>
 </div></div>
 <div class="foot rv"><a class="btn" href="https://www.instagram.com/wellnesswithcelinne/">See dates on Instagram</a></div>
@@ -752,8 +753,8 @@ var h=location.hash.slice(1);if(h)open(h);
 <p>I went along to the Mondrian × L'Uppercut event in Cannes, and I left with a big smile and slightly tired arms. Boxing is such a wonderful way to move: it is focus, rhythm and footwork, which, as a dancer, I love.</p>
 <p>If you have been curious about boxing, this is the spot I recommend for lessons in Cannes. Whether you are a complete beginner or simply want a new way to train while you are on the Riviera, it is a lovely place to start.</p>
 </div>
-<div class="tip"><span>Celinne's tip</span><p>Book a lesson, bring water and a good playlist in your head, and let yourself enjoy it.</p></div>
-<p class="sign">Celinne</p>
+<div class="tip"><span>Célinne's tip</span><p>Book a lesson, bring water and a good playlist in your head, and let yourself enjoy it.</p></div>
+<p class="sign">Célinne</p>
 </article>
 </div>
 <div class="scrim" aria-hidden="true"></div>
