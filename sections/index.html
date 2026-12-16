@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>All sections — Wellness with Celinne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Pinyon+Script&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#21452B;--g2:#285035;--c:#EFE6D8;--soft:#CFC7B4;--line:rgba(239,230,216,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--g);color:var(--c);font-family:'Jost',sans-serif;-webkit-font-smoothing:antialiased}
+.top{text-align:center;padding:70px 24px 40px;max-width:900px;margin:0 auto}
+.top .k{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
+.top h1{margin:16px 0 0;font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(48px,7vw,96px);line-height:.95;text-transform:uppercase}
+.top h1 em{display:block;font-family:'Pinyon Script',cursive;font-style:normal;text-transform:none;font-size:.55em;color:#DCCBAE}
+.top p{font-family:'Instrument Serif',serif;font-size:21px;line-height:1.55;color:var(--soft);margin:26px auto 0;max-width:40rem}
+.how{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:26px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.how b{color:var(--c);font-weight:400}
+.jump{position:sticky;top:0;z-index:20;background:rgba(33,69,43,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;justify-content:center;flex-wrap:wrap}
+.jump a{color:var(--c);text-decoration:none;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;padding:14px 16px}
+.jump a:hover{background:rgba(239,230,216,.08)}
+.grp{max-width:1320px;margin:0 auto;padding:80px 24px 10px}
+.grp h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,64px);text-transform:uppercase;margin:0 0 30px;text-align:center}
+.item{margin:0 0 70px;border:1px solid var(--line);background:var(--g2)}
+.bar{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.num{font-family:'Instrument Serif',serif;font-size:30px;line-height:1;min-width:46px;color:var(--soft)}
+.t{font-family:'Instrument Serif',serif;font-size:24px;line-height:1.2}
+.t small{display:block;font-family:'Jost',sans-serif;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+.v{display:inline-block;padding:3px 9px;border:1px solid var(--line);border-radius:99px;margin-right:8px}
+.v.now{background:var(--c);color:var(--g);border-color:var(--c)}
+.ctl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.keep{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.keep button{font:inherit;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding:9px 14px;background:none;color:var(--c);border:0;cursor:pointer}
+.keep button.on{background:var(--c);color:var(--g)}
+.keep button.no.on{background:#8b3b2f;color:#fff}
+.pos{display:flex;align-items:center;gap:8px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.pos input{width:58px;font:inherit;font-size:16px;letter-spacing:0;text-align:center;padding:7px;background:transparent;color:var(--c);border:1px solid var(--line);border-radius:6px}
+.note{grid-column:1/-1;width:100%;font-family:'Instrument Serif',serif;font-size:17px;padding:9px 12px;background:rgba(0,0,0,.12);color:var(--c);border:1px solid var(--line);border-radius:6px}
+.note::placeholder{color:rgba(239,230,216,.45)}
+.frame{position:relative;background:#fff;overflow:hidden}
+.frame iframe{display:block;width:100%;height:600px;border:0;transition:height .3s}
+.frame .open{position:absolute;right:12px;bottom:12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;background:rgba(33,69,43,.85);color:var(--c);padding:7px 11px;text-decoration:none;border-radius:99px}
+.item.kept{outline:2px solid var(--c)}
+.item.skip .frame{opacity:.35}
+.dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;display:flex;gap:10px;align-items:center;background:var(--c);color:var(--g);padding:10px 10px 10px 22px;border-radius:99px;box-shadow:0 12px 40px rgba(0,0,0,.35);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.dock button{font:inherit;letter-spacing:.2em;text-transform:uppercase;background:var(--g);color:var(--c);border:0;border-radius:99px;padding:11px 18px;cursor:pointer}
+.sheet{position:fixed;inset:0;z-index:40;background:rgba(10,25,15,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.sheet.on{display:flex}
+.sheet .in{background:var(--c);color:var(--g);max-width:680px;width:100%;max-height:85vh;overflow:auto;padding:36px 34px 30px;border-radius:4px}
+.sheet h3{margin:0 0 6px;font-family:'Instrument Serif',serif;font-weight:400;font-size:40px;text-transform:uppercase}
+.sheet ol{margin:18px 0 0;padding-left:26px;font-family:'Instrument Serif',serif;font-size:19px;line-height:1.5}
+.sheet ol li small{display:block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.12em;color:#43664A}
+.sheet .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sheet .row button{font:inherit;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:12px 18px;border-radius:99px;border:1px solid var(--g);background:var(--g);color:var(--c);cursor:pointer}
+.sheet .row button.ghost{background:none;color:var(--g)}
+.sheet .skipped{margin-top:18px;font-size:12px;letter-spacing:.06em;color:#43664A}
+@media (max-width:760px){.bar{grid-template-columns:auto 1fr}.ctl{grid-column:1/-1;justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div class="top">
+<div class="k">Wellness with Celinne</div>
+<h1>All sections<em>choose &amp; order</em></h1>
+<p>Every part of the site, from the current version and the earlier ones, side by side. Keep what you love, skip the rest, and give each kept part a number for its place on the page.</p>
+<div class="how"><span><b>1</b> · Keep or skip</span><span><b>2</b> · Give it a number</span><span><b>3</b> · Press “My selection” and copy the list</span></div>
+</div>
+<nav class="jump" id="jump"></nav>
+<main id="list"></main>
+<div style="height:120px"></div>
+<div class="dock"><span id="count">0 kept</span><button type="button" id="show">My selection</button></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sel-h"><div class="in">
+<h3 id="sel-h">My selection</h3>
+<div style="font-size:12px;letter-spacing:.06em;color:#43664A">In the order of the numbers you gave. Parts without a number come last.</div>
+<ol id="sel"></ol>
+<div class="skipped" id="skipped"></div>
+<div class="row"><button type="button" id="copy">Copy the list</button><button type="button" class="ghost" id="close">Close</button><button type="button" class="ghost" id="reset">Start over</button></div>
+</div></div>
+<script>
+var NOW='Now (live)', FRI='Fri 27 Nov', SUN='Sun 23 Nov';
+var G=[
+ ['Top of the home page',[
+  ['a1','Opening with the café awning',"“Bringing dance or massage to you, with a Scandinavian flair.”",NOW,'/index.html','.awning,#top'],
+  ['a2','Opening with the slogan',"“Movement that makes you happy”, no awning",FRI,'/v3/index.html','#top'],
+  ['a3','Scrolling band','Ballroom & Latin · Massage at Belle Plage · Bellinis à la plage…',NOW,'/index.html','.marquee']]],
+ ['About Celinne',[
+  ['b1','About Celinne — her own words',"“Let me introduce myself…”, signed With love, Celinne",NOW,'/index.html','#celinne'],
+  ['b2','About Celinne — first text','Lists her earlier jobs',SUN,'/v2/index.html','#celinne'],
+  ['b3','Meet Celinne — one postcard','Paris photo in a white postcard frame',NOW,'/index.html','.mood'],
+  ['b4','Meet Celinne — three postcards','Joy · Celinne · Energy, fanned out',FRI,'/v3/index.html','.mood']]],
+ ['Choosing what to see',[
+  ['c1','Offerings — three photo arches','Dance · Massage · Happenings, with photos',NOW,'/index.html','.giant'],
+  ['c2','Choose your moment — menu','Hover a word and a photo appears',FRI,'/v3/index.html','.idx'],
+  ['c3','Links to the other pages','“Also with Celinne”, at the bottom of each page',NOW,'/massage.html','.switch']]],
+ ['Dance',[
+  ['d1','Dance page title','',NOW,'/dance.html','.rhero'],
+  ['d2','Silhouette — “Every line begins with a breath”','On green',NOW,'/dance.html','.sil'],
+  ['d3','Silhouette — “Find your rhythm”','On white',FRI,'/v3/index.html','.sil'],
+  ['d4','Dance panel with the silhouette','Lesson types, “From joy, not fear”',NOW,'/dance.html','#dance'],
+  ['d5','Dance panel with the studio photo','Black-and-white studio photo',SUN,'/v2/index.html','#dance'],
+  ['d6','Dance panel with the spotlight photo','“For the joy of it”',FRI,'/v3/index.html','#dance'],
+  ['d7','In motion — ballroom videos','Two black-and-white videos',FRI,'/v3/index.html','.motion']]],
+ ['Massage',[
+  ['e1','Massage page title','',NOW,'/massage.html','.rhero'],
+  ['e2','Massage panel with the face photo','Treatment menu + notes below (Vodder / Renata França, Belle Plage)',NOW,'/massage.html','#massage,.mnotes'],
+  ['e3','Massage panel with Celinne on the terrace','Celinne by her table above the sea',FRI,'/v3/index.html','#massage'],
+  ['e4','Massage panel with the poolside photo','Towel and olive sprig by the pool',SUN,'/v2/index.html','#massage'],
+  ['e5','Client review','“The best massage I’ve ever had.”',SUN,'/v2/index.html','.quote']]],
+ ['Happenings & events',[
+  ['f1','Happenings page title','',NOW,'/happenings.html','.rhero'],
+  ['f2','Happenings — three text cards','Dance & Bellinis à la plage, Workshops & Brunches, Pop-ups',NOW,'/happenings.html','#happenings'],
+  ['f3','The Social Club — invitation cards','With the Bellini and tote-bag photos and ticket stubs',FRI,'/v3/index.html','#happenings'],
+  ['f4','Retreats & events — green box','Retreats · Corporate events · Pop-ups & brand collaborations',NOW,'/happenings.html','#retreats'],
+  ['f5','Retreats & events — beige box','Same text, beige box with green text',FRI,'/v3/index.html','#retreats'],
+  ['f6','Who it’s for','“For the curious, the joyful & the well-travelled”',SUN,'/v2/index.html','.club']]],
+ ['Retreats page',[
+  ['g1','Retreats page title','',NOW,'/retreats.html','.awning,.rhero'],
+  ['g2','Retreats postcard','Group by the coast',NOW,'/retreats.html','.mood'],
+  ['g3','At a retreat — videos','Group class and massage by the pool, in colour',FRI,'/v3/retreats.html','.motion'],
+  ['g4','Dance & massage at your retreat','Two panels',NOW,'/retreats.html','.spot'],
+  ['g5','How it works — I · II · III','',NOW,'/retreats.html','.sect'],
+  ['g6','Good to know','',NOW,'/retreats.html','.club']]],
+ ['City Guide',[
+  ['h1','City Guide title','',NOW,'/guide.html','.gh'],
+  ['h2','The cities — click to open','Cannes, Nice, Stockholm, Dubai, Bali',NOW,'/guide.html','#cities'],
+  ['h3','The journal — invitations & collaborations','Mondrian × L’Uppercut story + coming soon',NOW,'/guide.html','#journal'],
+  ['h4','From my notebook — coming soon','Four story ideas',NOW,'/guide.html','.soon']]],
+ ['Contact & footer',[
+  ['i1','Contact — “Indisputably, it is time.”','WhatsApp + contact form',NOW,'/index.html','#book'],
+  ['i2','Contact — “Make time for yourself”','WhatsApp + contact form',FRI,'/v3/index.html','#book'],
+  ['i3','Footer','Stripes + Wellness with Celinne',NOW,'/index.html','.stripes,footer'],
+  ['i4','Footer with the slogan','“Movement that makes you happy”',FRI,'/v3/index.html','.stripes,footer']]]
+];
+var KEY='wwc-sections-v1',S={};
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){S={};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}count();}
+var list=document.getElementById('list'),jump=document.getElementById('jump'),frames={};
+G.forEach(function(g,gi){
+  var sec=document.createElement('section');sec.className='grp';sec.id='g'+gi;
+  sec.innerHTML='<h2>'+g[0]+'</h2>';
+  var a=document.createElement('a');a.href='#g'+gi;a.textContent=g[0];jump.appendChild(a);
+  g[1].forEach(function(it){
+    var id=it[0],st=S[id]||{};
+    var src=it[4]+'?only='+encodeURIComponent(it[5]);
+    var el=document.createElement('article');el.className='item';el.id=id;
+    el.innerHTML='<div class="bar"><div class="num">'+id.toUpperCase()+'</div>'
+      +'<div class="t">'+it[1]+'<small><span class="v'+(it[3]===NOW?' now':'')+'">'+it[3]+'</span>'+(it[2]||'')+'</small></div>'
+      +'<div class="ctl"><div class="keep"><button type="button" class="yes">Keep</button><button type="button" class="no">Skip</button></div>'
+      +'<label class="pos">Place<input type="number" min="1" max="99" inputmode="numeric"></label></div>'
+      +'<input class="note" placeholder="Comment (optional): change text, photo…"></div>'
+      +'<div class="frame"><iframe loading="lazy" title="'+it[1].replace(/"/g,'')+'" src="'+src+'"></iframe><a class="open" href="'+it[4]+'" target="_blank" rel="noopener">Open page</a></div>';
+    var y=el.querySelector('.yes'),n=el.querySelector('.no'),p=el.querySelector('.pos input'),c=el.querySelector('.note');
+    function paint(){var s=S[id]||{};y.classList.toggle('on',s.k===1);n.classList.toggle('on',s.k===0);el.classList.toggle('kept',s.k===1);el.classList.toggle('skip',s.k===0);p.value=s.p||'';c.value=s.c||'';}
+    function set(k,v){S[id]=S[id]||{};S[id][k]=v;save();paint();}
+    y.onclick=function(){set('k',(S[id]||{}).k===1?null:1);};
+    n.onclick=function(){set('k',(S[id]||{}).k===0?null:0);};
+    p.oninput=function(){S[id]=S[id]||{};S[id].p=p.value?parseInt(p.value,10):null;if(p.value&&S[id].k!==1)S[id].k=1;save();paint();};
+    c.oninput=function(){S[id]=S[id]||{};S[id].c=c.value;save();};
+    paint();
+    frames[src]=el.querySelector('iframe');
+    sec.appendChild(el);
+  });
+  list.appendChild(sec);
+});
+addEventListener('message',function(e){var d=e.data;if(!d||!d.onlyPreview)return;
+  for(var k in frames){var f=frames[k];if(f.contentWindow===e.source){var h=Math.max(120,Math.min(d.h,4000));if(Math.abs(f.offsetHeight-h)>4)f.style.height=h+'px';}}});
+function all(){var out=[];G.forEach(function(g){g[1].forEach(function(it){out.push({it:it,g:g[0],s:S[it[0]]||{}});});});return out;}
+function count(){var k=all().filter(function(x){return x.s.k===1;}).length;document.getElementById('count').textContent=k+' kept';}
+count();
+var sheet=document.getElementById('sheet');
+function text(){var kept=all().filter(function(x){return x.s.k===1;}).sort(function(a,b){return (a.s.p||999)-(b.s.p||999);});
+  var lines=['Wellness with Celinne — my selection',''];
+  kept.forEach(function(x,i){lines.push((x.s.p||'–')+'. '+x.it[0].toUpperCase()+' '+x.it[1]+' ('+x.it[3]+')'+(x.s.c?' — '+x.s.c:''));});
+  var sk=all().filter(function(x){return x.s.k===0;});
+  if(sk.length){lines.push('');lines.push('Skip: '+sk.map(function(x){return x.it[0].toUpperCase()+' '+x.it[1];}).join('; '));}
+  return {kept:kept,sk:sk,txt:lines.join('\n')};}
+document.getElementById('show').onclick=function(){var r=text(),ol=document.getElementById('sel');ol.innerHTML='';
+  if(!r.kept.length){ol.innerHTML='<li>Nothing kept yet. Press “Keep” on the parts you like.</li>';}
+  r.kept.forEach(function(x){var li=document.createElement('li');li.innerHTML=(x.s.p?'<b>'+x.s.p+'</b> · ':'')+x.it[1]+'<small>'+x.it[0].toUpperCase()+' · '+x.it[3]+(x.s.c?' · '+x.s.c.replace(/</g,'&lt;'):'')+'</small>';ol.appendChild(li);});
+  document.getElementById('skipped').textContent=r.sk.length?('Skipped: '+r.sk.map(function(x){return x.it[1];}).join(' · ')):'';
+  sheet.classList.add('on');};
+document.getElementById('close').onclick=function(){sheet.classList.remove('on');};
+sheet.onclick=function(e){if(e.target===sheet)sheet.classList.remove('on');};
+document.getElementById('copy').onclick=function(){var t=text().txt,b=this;
+  function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy the list';},1800);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){prompt('Copy this:',t);});}else{prompt('Copy this:',t);}};
+document.getElementById('reset').onclick=function(){if(confirm('Clear all choices?')){S={};save();location.reload();}};
+addEventListener('keydown',function(e){if(e.key==='Escape')sheet.classList.remove('on');});
+</script>
+</body>
+</html>
