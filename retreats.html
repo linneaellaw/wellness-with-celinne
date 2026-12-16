@@ -394,6 +394,16 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
+.book .ways{margin-top:28px}
+.cform{max-width:920px;margin:26px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 30px}
+.cform .row2{display:contents}
+.cform>label,.cform .send,.cform .status{grid-column:1/-1}
+.cform label{gap:4px}
+.cform input,.cform select,.cform textarea{font-size:18px;padding:5px 2px}
+.cform textarea{min-height:64px;height:64px}
+.cform .send{margin-top:4px;padding:13px 30px;justify-self:center}
+.cform .status{min-height:0}
+@media (max-width:860px){.cform{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px}.cform label>span{font-size:9px;letter-spacing:.18em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cform select,.cform input{min-width:0;width:100%}.cform input,.cform select,.cform textarea{font-size:17px}}
 .book .mono{margin:70px auto 22px!important}
 .marquee{padding:0!important;height:46px;display:flex;align-items:center}
 .marquee div{display:inline-flex!important;align-items:center;flex:none;gap:34px!important;padding-right:34px!important;animation:slide 44s linear infinite!important}
