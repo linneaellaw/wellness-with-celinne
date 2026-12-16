@@ -391,7 +391,12 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .nav a:nth-child(n+4){border-top:1px solid var(--line)!important}
 }
 main{display:block}
-#celinne .cols p:nth-child(3){break-before:auto}
+#celinne .cols{columns:1!important;max-width:660px;margin:64px auto 0;text-align:center;hyphens:none;-webkit-hyphens:none;font-size:21px;line-height:1.7}
+#celinne .cols p{margin:0 0 1.3em;break-before:auto!important}
+#celinne .cols p:last-child{margin:0}
+#celinne .cols .orn{display:block;margin:6px auto 22px;font-family:'Pinyon Script',cursive;font-size:34px;line-height:1;color:var(--cocoa)}
+#celinne .cols .u{font-size:1.6em;vertical-align:-.06em}
+@media (max-width:860px){#celinne .cols{font-size:19px;line-height:1.65}}
 .label.k{color:var(--soft);margin:0}
 /* review band */
 .rband{background:#EFE6D8;color:#21452B;border-top:1px solid #21452B;border-bottom:1px solid #21452B;overflow:hidden;white-space:nowrap;padding:14px 0}
